@@ -1,8 +1,7 @@
 
 //id  name  status  area
-export function add (arr,obj){
-    console.log(obj);
-    
+export function add (arr,name,id,status,area){
+    let obj = {name,id,status,area}
     arr.push(obj)
 }
 export function sortbyvalue(arr,value){
@@ -19,7 +18,11 @@ export function filterbyid(arr,id){
 
 export function deletebyid(arr,id){
     let index = arr.find(element => element.id == id)
-    arr.splice(index,1)
+    if(index != undefined){
+        arr.splice(index,1) 
+        console.log('agent is delete');}     
+    else
+    console.log(`no found`);
 }
 
 export function editstatus(arr,id,new_status){

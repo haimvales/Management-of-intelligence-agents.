@@ -20,8 +20,12 @@ while(run === true){
             run = false;
             break;
         case '0':
-            let obj = input("Example: {name: id: status: area: }");
-            show_fn[0].name(agents,obj);
+            // let obj = input("Example: {name: id: status: area: }");
+            let name_obj = input(" {name: ? }");
+            let id_obj = input(" {id: ? }");
+            let status_obj = input(" {status: ? }");
+            let area_obj = input(" {area: ? }");
+            show_fn[0].name(agents,name_obj,id_obj,status_obj,area_obj);
             break;
         case '1':
             let value = input("Example: area[Iran,Lebanon,Gaza] or status[Retired,Discovered,Active in the mission,Active without a mission]");
@@ -30,7 +34,6 @@ while(run === true){
         case '2':
             let name = input("enter name find");
             console.log(show_fn[2].name(agents,name));
-            console.log(agents);
             break;
         case '3':
             let id = input("enter id find");
